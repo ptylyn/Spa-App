@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "178032051780",
+    "project_id": "lab5-fda70",
+    "storage_bucket": "lab5-fda70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178032051780:android:f31570e9ad935caaaade11",
+        "android_client_info": {
+          "package_name": "com.lab5_asyn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYfFsJbLy2e5mXJiH0Kjl4mCLxJxMKZjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
